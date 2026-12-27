@@ -1,0 +1,6 @@
+PARMDD: PARMDD parameter in JCL
+
+The PARMDD parameter in JCL (Job Control Language) is used to pass variable information to the processing program executed by a job step. It works in conjunction with a D
+D statement to specify the data source containing the parameters.
+
+
